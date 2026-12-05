@@ -1,5 +1,5 @@
 name: factory-sample
-description: A Next.js starter for factory-sample
+description: Second sample product, checked by the shared factory CI on exe.dev
 stack:
   web: next
   backend: next
